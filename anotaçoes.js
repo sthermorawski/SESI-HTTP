@@ -12,5 +12,6 @@ npm instal express
 --------------------------------------------------------------
 
 INICIAR SERVIDOR
-mode server.js -> nome do arquivo que contém o servidor
+mode server.js -> nome do arquivo que contem o servidor
+
 */ 

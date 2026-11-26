@@ -69,7 +69,7 @@ app.put("/aluno/:id", (req, res) => {
 
     const indice = alunos.findIndex(a => a.id === id);
 
-    if(indice === -1) {
+    if(indice == -1) {
         return res.status(404).json({
             mensagem: "aluno nao encontrado"
         });
